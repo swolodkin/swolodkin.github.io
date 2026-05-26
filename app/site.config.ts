@@ -57,6 +57,7 @@ export const site: SiteConfig = {
       tags: ["TypeScript", "Next.js"],
       links: {
         github: "https://github.com/swolodkin/squid-whitelist-proxy",
-        
       },
     },
+  ],
+};
